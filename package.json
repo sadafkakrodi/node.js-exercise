@@ -4,13 +4,14 @@
   "description": "sample express server",
   "license": "ISC",
   "author": "sadaf panji",
-  "type": "commonjs",
+  "type": "module",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "run": "node index.js"
   },
   "dependencies": {
-    "express": "^5.3.0"
+    "express": "^5.3.0",
+    "node-fetch": "^3.3.2"
   }
 }
