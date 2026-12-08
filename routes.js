@@ -24,4 +24,3 @@ const queryWeatherData = (query) => {
     };
 };
 export { routeHello, routeAPINames, routeWeather };
-//# sourceMappingURL=routes.js.map
